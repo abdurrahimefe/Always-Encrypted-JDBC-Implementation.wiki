@@ -6,7 +6,7 @@
 Add/Remove Snapin -> Certificates snapin)
  <img src="https://i.imgur.com/WFR4gIN.jpg" alt="Certification Center"> . 
 
- If application server and DB is located diferent machines, take export from Certification Center by clicking on certificate or use powershell code below. You should change master key path with your value and Password which we gave as "Demo" and export folder (C:/temp) and DnsName (is the name of certificate in mmc.exe) as yours.
+ If application server and DB is located different machines, take export from Certification Center by clicking on certificate or use powershell code below. You should change master key path with your value and Password which we gave as "Demo" and export folder (C:/temp) and DnsName (is the name of certificate in mmc.exe) as yours.
 
  
 `$MyCert = Get-ChildItem Cert:\CurrentUser\My\3B61D4053D200F07DD2D119ED953728E5BE9EF77-DnsName "Always Encrypted Auto Certificate1.cer"`
