@@ -48,7 +48,7 @@ Solution Proposal:
  
 *	If not equal, get the correct certificate with thumprint expressed in log.
 
-*	If equal,** log in windows by user expressed in jdbc connection pool** and install certificate into correct path.
+*	If equal, **log in to windows by user expressed in jdbc connection pool** and install certificate into correct path.
 
 (If keypath of master key starts with “currentuser/my” load certificate in windows certification center/current user, 
 
