@@ -6,16 +6,14 @@
 Add/Remove Snapin -> Certificates snapin)
  <img src="https://i.imgur.com/WFR4gIN.jpg" alt="Certification Center"> . 
 
- If application server and DB is located diferent machines, take export from Certification Center by clicking on certificate or use powershell code below. You should change master key path with your value and Password which we gave as "Demo" and export folder (C:/temp) as yours.
+ If application server and DB is located diferent machines, take export from Certification Center by clicking on certificate or use powershell code below. You should change master key path with your value and Password which we gave as "Demo" and export folder (C:/temp) and DnsName (is the name of certificate in mmc.exe) as yours.
 
-To export certificate by using powershell use this code. 
+ 
 `$MyCert = Get-ChildItem Cert:\CurrentUser\My\3B61D4053D200F07DD2D119ED953728E5BE9EF77-DnsName "Always Encrypted Auto Certificate1.cer"`
 
 `$pwd = ConvertTo-SecureString -String "Demo" -Force –AsPlainText`
 
 `Export-PfxCertificate -CertStoreLocation Cert:\CurrentUser\My\3B61D4053D200F07DD2D119ED953728E5BE9EF77-FilePath C:\Temp\MyCert.pfx -Password $pwd`
-
-"Demo" is certificate password and certificate will be exported into c:/Temp folder
 
 3.	Download JCE jars from [[https://www.oracle.com/technetwork/java/javase/downloads/jce-all-download-5170447.html|Oracle JCE]]
 (If you use IBM WAS download it from [[https://www14.software.ibm.com/webapp/iwm/web/preLogin.do?source=jcesdk|IBM Websphere Application Server WAS]])
