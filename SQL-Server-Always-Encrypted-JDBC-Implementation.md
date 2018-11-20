@@ -1,6 +1,6 @@
-### ## Implementations
+###  Implementations
 1.	Encrypt Table columns and see the master key path
-        {{<img src="https://i.imgur.com/55FO9zE.jpg" alt="Master Key">|Master Key}}
+        <img src="https://i.imgur.com/55FO9zE.jpg" alt="Master Key">
  
 2.	See the certificate in microsoft certification center {{<img src="https://i.imgur.com/WFR4gIN.jpg" alt="Certification Center">|Certification Center}} . (Start -> Run -> mmc.exe
 Add/Remove Snapin -> Certificates snapin)
