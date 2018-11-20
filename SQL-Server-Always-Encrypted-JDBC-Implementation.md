@@ -4,6 +4,7 @@
  
 2.	See the certificate in microsoft certification center {{<img src="https://i.imgur.com/WFR4gIN.jpg" alt="Certification Center">|Certification Center}} . (Start -> Run -> mmc.exe
 Add/Remove Snapin -> Certificates snapin)
+
  if application server and DB is located diferent machines take export from Certification Center by clicking on certificate or use powershell code below. You should change thumprint of certificate as yours.
 {{{$MyCert = Get-ChildItem Cert:\CurrentUser\My\3B61D4053D200F07DD2D119ED953728E5BE9EF77-DnsName "Always Encrypted Auto Certificate1.cer"
 
